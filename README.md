@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC8E6,100:CDB8FF&height=200&section=header&text=Wipawin%20Tungwattanakittikul&fontSize=34&fontColor=ffffff&animation=twinkling&fontAlignY=36" width="100%"/> <!-- 1 -->
 
-<img src="./assets/pixel-bunny.svg" width="220" alt="pixel bunny"/> <!-- 2 -->
-
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3000&pause=1000&color=B388EB&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Wipawin+%E2%9C%A8;3rd-year+Digital+Science+%26+Technology+%40+KU;QA+%C2%B7+UX%2FUI+%C2%B7+IT+Support;Looking+for+a+Co-op+Internship" alt="typing"/> <!-- 3 -->
 
 <br/><br/>
