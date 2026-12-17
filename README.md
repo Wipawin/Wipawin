@@ -91,15 +91,6 @@ Problem-solving and clear communication when something breaks. <br/>
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=Wipawin&show_icons=true&hide_border=true&bg_color=FFF5FA&title_color=B388EB&icon_color=FF8FC7&text_color=6B5B7B&count_private=true" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wipawin&layout=compact&hide_border=true&bg_color=FFF5FA&title_color=B388EB&text_color=6B5B7B" /> <!-- 7 -->
-
-<br/>
-
 <sub>🌙 Thanks for stopping by! | ขอบคุณที่แวะมานะคะ ✨</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:CDB8FF,100:FFC8E6&height=100&section=footer&animation=twinkling" width="100%"/>
